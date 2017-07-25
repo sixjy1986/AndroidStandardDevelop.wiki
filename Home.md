@@ -20,8 +20,7 @@
 
 工欲善其事，必先利其器。
 
-尽量使用最新版的IDE进行开发；
-编码格式统一为UTF-8；
-编辑完.java、 .xml等文件后一定要格式化（基本格式方面使用 AS 默认模板即可）；
-删除多余的import，减少警告出现，可利用AS的Optimize Imports(Settings → Keymap → Optimize Imports)快捷键；
-Android开发者工具可以参考这里～ Android开发者工具
+1. 尽量使用最新版的IDE进行开发；
+2. 编码格式统一为UTF-8；
+3. 编辑完.java、 .xml等文件后一定要格式化（基本格式方面使用 AS 默认模板即可）；
+4. 删除多余的import，减少警告出现，可利用AS的Optimize Imports(Settings → Keymap → Optimize Imports)快捷键；
